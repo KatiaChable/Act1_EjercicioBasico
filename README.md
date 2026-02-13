@@ -1,18 +1,28 @@
-## Getting Started
+### Sistema de Urna Electoral en Java
+## Descripción
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Este proyecto implementa un sistema básico de simulación de una urna electoral utilizando programación orientada a objetos en Java.
 
-## Folder Structure
+El programa permite:
+- Definir la cantidad de candidatos desde teclado.
+- Registrar votos ingresando el número del candidato.
+- Finalizar la votación ingresando 0.
+- Calcular y mostrar el porcentaje de votos obtenidos por cada candidato.
+- El desarrollo se realizó utilizando estructuras dinámicas (ArrayList) y separación de responsabilidades en clases.
 
-The workspace contains two folders by default, where:
+## Clases del proyecto
+El repositorio contiene las siguientes clases:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+# Urna.java
+- Clase que contiene la lógica del sistema:
+- Almacena los votos en un ArrayList<Integer>.
+- Registra los votos de cada candidato.
+- Calcula el total de votos.
+- Muestra los resultados y porcentajes.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+# App.java
+Clase principal que:
+- Solicita al usuario la cantidad de candidatos.
+- Captura los votos desde teclado
+- Finaliza la votación al ingresar 0
+- Muestra los resultados llamando a los métodos de la clase Urna
