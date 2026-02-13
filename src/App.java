@@ -4,29 +4,29 @@ public class App {
 
     public static void main(String[] args) {
 
-        Scanner teclado = new Scanner(System.in);
+        Scanner keyboard = new Scanner(System.in);
 
-        System.out.println("Ingrese la cantidad de candidatos:");
-        int cantidad = teclado.nextInt();
+        System.out.println("Número de candidatos: ");
+        int cantidad = keyboard.nextInt();
 
         Urna urna = new Urna(cantidad);
 
         int numero;
 
         System.out.println("Ingrese numero del candidato (1-" + cantidad + ")");
-        System.out.println("Presione 0 para finalizar");
+        System.out.println("Presione 0 para finalizar la votación");
 
-        numero = teclado.nextInt();
+        numero = keyboard.nextInt();
 
         while (numero != 0) {
 
             urna.registrarVoto(numero);
-            numero = teclado.nextInt();
+            numero = keyboard.nextInt();
         }
 
-        System.out.println("\n----- RESULTADOS -----");
+        System.out.println("\n RESULTADOS DE LA VOTACIÓN");
         urna.mostrarResultados();
 
-        teclado.close();
+        keyboard.close();
     }
 }
